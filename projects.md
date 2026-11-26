@@ -4,59 +4,46 @@ title: Projects
 permalink: /projects/
 ---
 
-# Featured Projects
+# Engineering, Cybersecurity & QA Projects
 
-A showcase of software systems, open-source projects, and backend architectures I've built.
-
----
-
-## 🚴 [BikeStore Management Platform](https://github.com/AhmedSalah-hub/bikestore)
-**Stack:** `.NET 9` | `Entity Framework Core 9` | `Microsoft SQL Server` | `LINQ`
-
-A full-scale e-commerce and retail inventory data layer modeling customer orders, product catalogs, brand hierarchies, and staff assignments.
-- Built on top of **.NET 9** utilizing modern **Entity Framework Core 9** mappings.
-- Implements complex entity relationships (1:1, 1:N, N:M), foreign key constraints, and navigation properties.
-- Structured with clean separation between `Models`, `Data` (DbContext), and core execution pipelines.
-
-[View on GitHub →](https://github.com/AhmedSalah-hub/bikestore)
+A complete catalog of backend `.NET` architectures, security analysis tooling, and open-source repositories on [github.com/AhmedSalah-hub](https://github.com/AhmedSalah-hub).
 
 ---
 
-## 📝 [Exam Management System](https://github.com/AhmedSalah-hub/ExamManagementSystem)
-**Stack:** `C#` | `Object-Oriented Programming` | `Console Architecture`
-
-A modular and interactive examination platform designed with strict OOP principles.
-- Supports heterogeneous question types (`True/False`, `Multiple Choice / Choose One`) with polymorphic scoring.
-- Implements difficulty level modeling (`Easy`, `Hard`) and customized question banks.
-- Features real-time test execution, user input validation, and automated grade calculation.
-
-[View on GitHub →](https://github.com/AhmedSalah-hub/ExamManagementSystem)
+## 🏢 1. [Shatbly — Service Booking Platform (Servers-Booking-Platform)](https://github.com/AhmedSalah-hub/Servers-Booking-Platform)
+**Stack:** `C#` | `ASP.NET Core Web API & MVC` | `Entity Framework Core` | `SQL Server` | `SignalR` | `Hangfire` | `RBAC Security`
+- Architected and developed an enterprise-ready full-stack service booking platform connecting clients with maintenance technicians via live tracking and real-time SignalR chat.
+- Engineered core domain models, relational SQL Server schemas, and Hangfire background job processing.
+- Implemented Role-Based Access Control (RBAC), JWT/OTP authentication, and application health checks.
 
 ---
 
-## 🎓 [Student Management System](https://github.com/AhmedSalah-hub/Student_Management_System)
-**Stack:** `C#` | `Data Structures` | `Domain Modeling`
-
-An academic record administration tool handling student lifecycles, course enrollments, grade tracking, and reporting.
-- Designed with modular classes separating business entities from data manipulation.
-- Includes safe record search, updates, deletion, and summary statistics.
-
-[View on GitHub →](https://github.com/AhmedSalah-hub/Student_Management_System)
+## 🛡️ 2. [CodeProbe Engine — AST Security Analysis & LLM Evaluation Harness](https://github.com/AhmedSalah-hub/codeprobe-engine)
+**Stack:** `Python` | `AST Static Analysis` | `Security Auditing` | `Software QA` | `LLM Red Teaming`
+- Automated code intelligence engine that parses Abstract Syntax Trees (AST) to flag security anti-patterns, complexity bottlenecks, and contract violations.
+- Built-in pairwise evaluation harness for benchmarking and auditing AI/LLM code generation quality.
 
 ---
 
-## 🧮 [Operations on a List & Collection Algorithms](https://github.com/AhmedSalah-hub/Operations-on-a-list)
-**Stack:** `C#` | `Algorithms` | `Data Structures`
-
-A hands-on implementation of collection manipulation algorithms, filtering, transformations, and custom list operations demonstrating algorithmic complexity and clean code standards.
-
-[View on GitHub →](https://github.com/AhmedSalah-hub/Operations-on-a-list)
+## 🚴 3. [BikeStore — Enterprise E-Commerce & Inventory System](https://github.com/AhmedSalah-hub/bikestore)
+**Stack:** `.NET 9` | `C#` | `Entity Framework Core 9` | `Microsoft SQL Server` | `LINQ`
+- Full-scale e-commerce and retail inventory data layer modeling customer orders, product catalogs, brand hierarchies, and staff assignments using .NET 9 and EF Core 9.
+- Implements complex 1:1, 1:N, and N:M relational mappings, foreign key constraints, and high-performance LINQ queries.
 
 ---
 
-## 🧹 [Carpet Cleaning Service Billing & Estimator](https://github.com/AhmedSalah-hub/Estatment-for-carpet-cleaning-service)
-**Stack:** `C#` | `Financial Logic` | `Numeric Formatting`
+## 📝 4. [Exam Management & Automated Grading System](https://github.com/AhmedSalah-hub/ExamManagementSystem)
+**Stack:** `C#` | `.NET` | `Object-Oriented Programming (OOP)` | `SOLID Principles`
+- Polymorphic examination engine supporting multiple question models (`True/False`, `Multiple Choice`), difficulty tiers, input validation, and automated grading telemetry.
 
-A commercial service pricing estimator calculating square-footage rates, tax calculations, dynamic discounts, and generating formatted invoice summaries.
+---
 
-[View on GitHub →](https://github.com/AhmedSalah-hub/Estatment-for-carpet-cleaning-service)
+## 🎓 5. [Student Academic Administration System](https://github.com/AhmedSalah-hub/Student_Management_System)
+**Stack:** `C#` | `.NET` | `Domain Modeling` | `Data Structures`
+- Modular academic records management system handling student lifecycles, course enrollments, grade tracking, and safe CRUD persistence.
+
+---
+
+## 🧮 6. [Algorithmic List Operations](https://github.com/AhmedSalah-hub/Operations-on-a-list) & [Service Billing Estimator](https://github.com/AhmedSalah-hub/Estatment-for-carpet-cleaning-service)
+**Stack:** `C#` | `Data Structures & Algorithms` | `Financial Billing Logic`
+- Collection manipulation algorithms and decimal-precision commercial invoice/tax estimation systems implemented in C#.

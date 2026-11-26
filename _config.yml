@@ -1,14 +1,14 @@
 theme: minima
-title: Ahmed Salah
-description: Software Engineer & .NET Developer. Notes on modern C#, .NET 9, EF Core, SQL Server, and Clean Architecture.
+title: "Ahmed Salah | Backend .NET Engineer, Cybersecurity Admin & Software QA"
+description: "Portfolio of Ahmed Salah — Backend Software Engineer (.NET 8/9, C#, ASP.NET Core, EF Core, SQL Server), NTI Professional Security Administrator & ISC2 Certified in Cybersecurity (CC), SOC Analyst, Penetration Tester, and Software QA Engineer."
 author: Ahmed Salah
 baseurl: "/skills-github-pages"
 url: "https://ahmedsalah-hub.github.io"
 github_username: AhmedSalah-hub
 
 header_pages:
-  - about.md
   - projects.md
+  - about.md
 
 minima:
   date_format: "%b %d, %Y"

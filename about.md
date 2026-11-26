@@ -4,36 +4,38 @@ title: About
 permalink: /about/
 ---
 
-# About Me
+# About Ahmed Salah
 
-Hi! I'm **Ahmed Salah**, a passionate **Software Engineer** specializing in modern backend development with **C#**, **.NET 9**, and **Microsoft SQL Server**.
-
-I love architecting robust, clean, and maintainable software systems that solve real-world problems. My engineering focus centers around domain modeling, database query optimization, and applying clean design patterns to build resilient services.
+I am a **Computer Science Engineer** and **Backend Software Developer (.NET / C# / ASP.NET Core)** based in Alexandria, Egypt, combining enterprise backend architecture with **Cybersecurity Administration (NTI & ISC2 Certified in Cybersecurity)**, **SOC Operations**, **Penetration Testing**, and **Software Quality Assurance (QA)**.
 
 ---
 
-## 🛠️ Technical Stack & Skills
+## 🏗️ 1. Backend Software Engineering (.NET Ecosystem)
+- **Languages & Core Frameworks:** C#, .NET 8/9, ASP.NET Core Web API (RESTful), ASP.NET Core MVC, Entity Framework Core (EF Core 9), LINQ, SignalR, Hangfire.
+- **Software Architecture:** Clean Architecture, Domain-Driven Design (DDD), CQRS, MediatR, FluentValidation, SOLID Principles, Object-Oriented Programming (OOP), Repository & Unit of Work Patterns, Dependency Injection.
+- **Databases:** Microsoft SQL Server, T-SQL, Entity Relationship Design (ERD), Code-First Migrations, Query Profiling & Indexing, NoSQL, MongoDB.
 
-- **Languages**: C#, T-SQL / SQL, JavaScript, HTML5, CSS3, Bash
-- **Frameworks & Core**: .NET 9, ASP.NET Core, Entity Framework Core (EF Core 9), LINQ
-- **Databases**: Microsoft SQL Server, Relational Data Modeling, Schema Design, Performance Indexing
-- **Architecture & Paradigms**: Clean Architecture, Object-Oriented Programming (OOP), Domain-Driven Design (DDD) principles, RESTful APIs
-- **Development Tools**: Visual Studio, VS Code, Git, GitHub Actions, Postman
+## 🛡️ 2. Cybersecurity Administration, SOC & Penetration Testing
+- **NTI Professional Security Administrator Track:** Intensive training at the **National Telecommunication Institute (NTI)** covering **Red Hat Enterprise Linux System Administration (RH124)**, Bash/Shell scripting, access control hardening, and enterprise network defense.
+- **ISC2 Certified in Cybersecurity (CC) Full Track:** Completed all 5 accredited domains (*Security Principles*, *Incident Response, Business Continuity & Disaster Recovery*, *Access Control Concepts*, *Network Security*, and *Security Operations / SOC*) + Final Assessment (Learner ID: `672a39b5-6d35-4b77-b1d8-a20a81d6c08a`).
+- **Offensive Security & Red Teaming:** Web & API Penetration Testing, OWASP Top 10 vulnerability auditing, IDOR/BOLA detection, and adversarial AI/LLM Red Teaming.
 
----
-
-## 💡 Engineering Philosophy
-
-1. **Simplicity Over Cleverness**: Code should be readable, predictable, and easy to maintain by any teammate.
-2. **Database Integrity & Efficiency**: Efficient data access starts with proper relational design, appropriate indexing, and query profiling.
-3. **Continuous Learning**: Technologies evolve rapidly, and I continuously refine my knowledge by building projects, reading source code, and sharing what I discover.
+## 🧪 3. Software Quality Assurance (QA) & Automation
+- **Functional & Security QA:** End-to-end API contract verification, boundary/mutation fuzzing, automated unit & integration testing (xUnit, Postman), and database transaction integrity verification.
+- **Polyglot Tooling:** Python (AST static analysis & automation), JavaScript, TypeScript, HTML5, CSS3, Bash, Docker, Git, GitHub Actions, JSON, YAML, Markdown.
 
 ---
 
-## 📬 Let's Connect
+## 🎓 Education & Languages
+- **B.Sc. in Computer Science** — Faculty of Computers and Information, Damanhour University *(Graduated Sept 2023 | Grade: Good 80.29% | GPA: 2.95/4.00)*.
+- **Languages:**
+  - **Arabic:** Native (Modern Standard Arabic / MSA, Egyptian Arabic, Romanized Arabic)
+  - **English (en-US):** Fluent / Professional Working Proficiency
 
-I'm always open to discussing software architecture, backend engineering, and new opportunities:
+---
 
-- **GitHub**: [@AhmedSalah-hub](https://github.com/AhmedSalah-hub)
-- **LinkedIn**: [Ahmed Salah](https://linkedin.com/)
-- **Email**: [ahmedsalah.dev@example.com](mailto:ahmedsalah.dev@example.com)
+## 📬 Contact & Links
+- **GitHub:** [github.com/AhmedSalah-hub](https://github.com/AhmedSalah-hub)
+- **LinkedIn:** [linkedin.com/in/ahmedsa21](https://www.linkedin.com/in/ahmedsa21)
+- **Email:** [ahmd5547530@gmail.com](mailto:ahmd5547530@gmail.com)
+- **CV / Resume (PDF):** [Download Ahmed_Salah_Backend_Security_QA_CV.pdf]({{ '/assets/Ahmed_Salah_Backend_Security_QA_CV.pdf' | relative_url }})
